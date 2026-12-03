@@ -11,6 +11,16 @@ export const metadata: Metadata = {
 
 const posts = [
   {
+    href: "/blog/what-a-usace-mat-sinking-schedule-adds-to-a-river-handoff",
+    ariaLabel: "Read What A USACE Mat Sinking Schedule Adds To A River Handoff",
+    dateTime: "2026-12-03",
+    dateLabel: "December 3, 2026",
+    category: "River Operations",
+    readTime: "4 minute read",
+    title: "What A USACE Mat Sinking Schedule Adds To A River Handoff",
+    description: "How a current USACE mat-sinking schedule can provide dated Lower Mississippi planning context without becoming a vessel schedule, access answer, or navigation instruction.",
+  },
+  {
     href: "/blog/what-a-weather-update-adds-to-a-river-handoff",
     ariaLabel: "Read What A Weather Update Adds To A River Handoff",
     dateTime: "2026-11-26",

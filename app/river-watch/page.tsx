@@ -149,6 +149,9 @@ export default function RiverWatchPage() {
               The <a href="https://forecast.weather.gov/product.php?issuedby=lsx&amp;product=RVA&amp;site=lsx" target="_blank" rel="noopener noreferrer">NWS river summary</a> supplies the gauge names and issuance time. River stages alone do not establish vessel access or a delivery window.
             </p>
             <p>
+              <strong>Separate project context:</strong> USACE Memphis <a href="https://ndc.ops.usace.army.mil/ords/ntni/print_nav_notice?in_nav_notice_number=215659&amp;in_title_formatting=UB" target="_blank" rel="noopener noreferrer">Navigation Notice 215659</a>, issued November 19, 2026, lists a mat-sinking schedule across named Lower Mississippi and White River reaches and is effective until further notice. It is a source-linked planning reference, not a statement about a particular vessel, landing, or handoff window.
+            </p>
+            <p>
               This page receives a dated morning check every day. If no material official update is available,
               the page says that directly instead of treating older conditions as new. If a source has a newer
               update, the source itself controls.
