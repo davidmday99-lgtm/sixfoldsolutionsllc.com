@@ -11,6 +11,16 @@ export const metadata: Metadata = {
 
 const posts = [
   {
+    href: "/blog/why-nearby-river-gauges-need-their-own-lines-in-a-handoff",
+    ariaLabel: "Read Why Nearby River Gauges Need Their Own Lines In A Handoff",
+    dateTime: "2026-12-10",
+    dateLabel: "December 10, 2026",
+    category: "River Conditions",
+    readTime: "4 minute read",
+    title: "Why Nearby River Gauges Need Their Own Lines In A Handoff",
+    description: "How keeping each current NWS gauge reading tied to its own location and source can make a river handoff clearer without becoming an access answer or navigation instruction.",
+  },
+  {
     href: "/blog/what-a-usace-mat-sinking-schedule-adds-to-a-river-handoff",
     ariaLabel: "Read What A USACE Mat Sinking Schedule Adds To A River Handoff",
     dateTime: "2026-12-03",
