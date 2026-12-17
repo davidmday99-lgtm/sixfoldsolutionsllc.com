@@ -11,6 +11,16 @@ export const metadata: Metadata = {
 
 const posts = [
   {
+    href: "/blog/what-a-24-hour-river-change-adds-to-a-handoff",
+    ariaLabel: "Read What A 24-Hour River Change Adds To A Handoff",
+    dateTime: "2026-12-17",
+    dateLabel: "December 17, 2026",
+    category: "River Conditions",
+    readTime: "4 minute read",
+    title: "What A 24-Hour River Change Adds To A Handoff",
+    description: "How an NWS summary's reported 24-hour change can add dated river context to a handoff without becoming an access answer, transit plan, or delivery instruction.",
+  },
+  {
     href: "/blog/why-nearby-river-gauges-need-their-own-lines-in-a-handoff",
     ariaLabel: "Read Why Nearby River Gauges Need Their Own Lines In A Handoff",
     dateTime: "2026-12-10",
