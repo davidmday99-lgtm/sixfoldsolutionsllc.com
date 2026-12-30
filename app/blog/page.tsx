@@ -11,6 +11,16 @@ export const metadata: Metadata = {
 
 const posts = [
   {
+    href: "/blog/how-to-read-usace-lock-reports-for-a-river-handoff",
+    ariaLabel: "Read How To Read USACE Lock Reports For A River Handoff",
+    dateTime: "2026-12-30",
+    dateLabel: "December 30, 2026",
+    category: "Lock Operations",
+    readTime: "4 minute read",
+    title: "How To Read USACE Lock Reports For A River Handoff",
+    description: "A practical guide to USACE lock queue, status, and river traffic reports for Mississippi River shoreside planning.",
+  },
+  {
     href: "/blog/what-a-24-hour-river-change-adds-to-a-handoff",
     ariaLabel: "Read What A 24-Hour River Change Adds To A Handoff",
     dateTime: "2026-12-17",
